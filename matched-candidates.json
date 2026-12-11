@@ -1,30 +1,12 @@
 {
-  "generatedAt": "2026-12-11T12:04:00.083Z",
+  "generatedAt": "2026-12-11T22:24:33.285Z",
   "channel": "@TsubameSanjoTV",
   "candidates": [
-    {
-      "spotSlug": "anthem",
-      "spotTitle": "Anthem",
-      "videoId": "G-ENosGabeU",
-      "videoTitle": "新潟県で人気NO.1とんかつ屋！とんかつ三条【燕三条TV】｜The Best Tonkatsu(Japanese Pork Cutlet) in Niigata Pref!",
-      "publishedAt": "2022-07-15T09:05:23Z",
-      "confidence": "low",
-      "reason": "店名のごく一部（連続3文字、店名の50%）がタイトルに含まれる可能性"
-    },
-    {
-      "spotSlug": "bar-keywest",
-      "spotTitle": "Bar Keywest",
-      "videoId": "G-ENosGabeU",
-      "videoTitle": "新潟県で人気NO.1とんかつ屋！とんかつ三条【燕三条TV】｜The Best Tonkatsu(Japanese Pork Cutlet) in Niigata Pref!",
-      "publishedAt": "2022-07-15T09:05:23Z",
-      "confidence": "low",
-      "reason": "店名のごく一部（連続3文字、店名の43%）がタイトルに含まれる可能性"
-    },
     {
       "spotSlug": "bird",
       "spotTitle": "バード",
       "videoId": "qoQCI2G_j0k",
-      "videoTitle": "女性バーテンダーによる日本一のカクテルが飲めるBAR！ラスティーズセカンド【本寺小路】【燕三条TV】｜新潟県三条市",
+      "videoTitle": "女性バーテンダーによる日本一のカクテルが飲めるBAR「ラスティーズセカンド」｜新潟県三条市・本寺小路【燕三条TV】",
       "publishedAt": "2023-06-06T09:17:58Z",
       "confidence": "medium",
       "reason": "店名の一部（連続2文字、店名の67%）がタイトルに含まれる"
@@ -33,16 +15,25 @@
       "spotSlug": "bird",
       "spotTitle": "バード",
       "videoId": "60lDLP2yGCI",
-      "videoTitle": "【燕三条TV】美しい時間（24時までワインが楽しめて〆飯に本格的なカレーも食べられるキャフ&ェバー）｜新潟県燕市",
+      "videoTitle": "24時までワインが楽しめて〆飯に本格カレーも食べられるカフェ＆バー「美しい時間」｜新潟県燕市【燕三条TV】",
       "publishedAt": "2021-05-09T06:36:09Z",
       "confidence": "medium",
       "reason": "店名の一部（連続2文字、店名の67%）がタイトルに含まれる"
     },
     {
+      "spotSlug": "cafe-and-pub-liz",
+      "spotTitle": "カフェ＆パブ リズ",
+      "videoId": "60lDLP2yGCI",
+      "videoTitle": "24時までワインが楽しめて〆飯に本格カレーも食べられるカフェ＆バー「美しい時間」｜新潟県燕市【燕三条TV】",
+      "publishedAt": "2021-05-09T06:36:09Z",
+      "confidence": "low",
+      "reason": "店名のごく一部（連続4文字、店名の50%）がタイトルに含まれる可能性"
+    },
+    {
       "spotSlug": "daikokutei-honten",
       "spotTitle": "大黒亭 本店",
       "videoId": "BNrTYET8J0Y",
-      "videoTitle": "三条カレーラーメンの老舗  大黒亭で 飲む！【本寺小路】『燕三条TV】新潟県三条市",
+      "videoTitle": "三条カレーラーメンの老舗「大黒亭」で飲む！｜新潟県三条市・本寺小路【燕三条TV】",
       "publishedAt": "2025-06-25T13:08:50Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続3文字、店名の60%）がタイトルに含まれる可能性"
@@ -51,7 +42,7 @@
       "spotSlug": "mendocoro-daisho-honjikoji",
       "spotTitle": "麺処 大昇 本寺小路店",
       "videoId": "v3KCHIYP4V8",
-      "videoTitle": "【燕三条TV】麺処 清水 三条店（黄金の鶏スープ・美しい麺線）｜新潟県三条市",
+      "videoTitle": "黄金の鶏スープ・美しい麺線「麺処 清水 三条店」｜新潟県三条市【燕三条TV】",
       "publishedAt": "2020-07-01T10:41:13Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続2文字、店名の40%）がタイトルに含まれる可能性"
@@ -60,7 +51,7 @@
       "spotSlug": "motsuyaki-takahashi",
       "spotTitle": "もつ焼き たかはし",
       "videoId": "H8MmA-0mG_8",
-      "videoTitle": "もつ焼き串ん 串焼き屋のパイオニア【燕三条TV】【新潟県三条市】【本寺小路】",
+      "videoTitle": "もつ焼き串ん 串焼き屋のパイオニア｜新潟県三条市・本寺小路【燕三条TV】",
       "publishedAt": "2026-09-18T09:01:36Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続4文字、店名の50%）がタイトルに含まれる可能性"
@@ -68,8 +59,17 @@
     {
       "spotSlug": "motsuyaki-takahashi",
       "spotTitle": "もつ焼き たかはし",
+      "videoId": "Qr1JB-iAL2o",
+      "videoTitle": "極上のジンギスカンが食べられる店「もつ焼き 多しろ」｜新潟県三条市【燕三条TV】",
+      "publishedAt": "2022-06-15T08:38:11Z",
+      "confidence": "low",
+      "reason": "店名のごく一部（連続4文字、店名の50%）がタイトルに含まれる可能性"
+    },
+    {
+      "spotSlug": "motsuyaki-takahashi",
+      "spotTitle": "もつ焼き たかはし",
       "videoId": "SubTuwkPInY",
-      "videoTitle": "【燕三条TV】もつ焼き道場 燕店（名物的な存在である肉みそは必見）｜新潟県燕市本東太田",
+      "videoTitle": "名物的な存在である肉みそは必見！「もつ焼き道場 燕店」｜新潟県燕市東太田【燕三条TV】",
       "publishedAt": "2020-07-28T15:23:25Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続4文字、店名の50%）がタイトルに含まれる可能性"
@@ -78,7 +78,7 @@
       "spotSlug": "new-kantetsu",
       "spotTitle": "ニューカンテツ",
       "videoId": "LZabXkPdAp0",
-      "videoTitle": "【燕三条TV】酒肴家  武（クジラから半殺し？のイカ料理まで圧倒的メニュー数を誇る本寺小路の居酒屋）【本寺小路】【新潟県三条市】",
+      "videoTitle": "クジラからイカ料理まで圧倒的メニュー数を誇る居酒屋「酒肴家 武」｜新潟県三条市・本寺小路【燕三条TV】",
       "publishedAt": "2021-11-28T10:07:16Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続3文字、店名の43%）がタイトルに含まれる可能性"
@@ -87,7 +87,7 @@
       "spotSlug": "new-kantetsu",
       "spotTitle": "ニューカンテツ",
       "videoId": "XN3kq_1podo",
-      "videoTitle": "スタミナ料理焼肉ホルモン ニュー大丸（秘伝の味噌ダレで食べるホルモン最強説！）【本寺小路】【燕三条TV】【新潟県三条市】",
+      "videoTitle": "秘伝の味噌ダレで食べるホルモン最強説！「ニュー大丸」｜新潟県三条市・本寺小路【燕三条TV】",
       "publishedAt": "2021-02-02T09:15:24Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続3文字、店名の43%）がタイトルに含まれる可能性"
@@ -96,7 +96,7 @@
       "spotSlug": "nihonryouri-koyamaya",
       "spotTitle": "日本料理 小山屋",
       "videoId": "nOYmtvMTCDk",
-      "videoTitle": "【燕三条TV】三条 かわ波（季節折々の絶品料理を楽しめる日本料理屋）｜新潟県三条市横町",
+      "videoTitle": "季節折々の絶品料理を楽しめる日本料理屋「三条 かわ波」｜新潟県三条市横町【燕三条TV】",
       "publishedAt": "2020-09-17T09:19:54Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続4文字、店名の57%）がタイトルに含まれる可能性"
@@ -105,7 +105,7 @@
       "spotSlug": "nihonryouri-uocho",
       "spotTitle": "日本料理 魚長",
       "videoId": "nOYmtvMTCDk",
-      "videoTitle": "【燕三条TV】三条 かわ波（季節折々の絶品料理を楽しめる日本料理屋）｜新潟県三条市横町",
+      "videoTitle": "季節折々の絶品料理を楽しめる日本料理屋「三条 かわ波」｜新潟県三条市横町【燕三条TV】",
       "publishedAt": "2020-09-17T09:19:54Z",
       "confidence": "medium",
       "reason": "店名の一部（連続4文字、店名の67%）がタイトルに含まれる"
@@ -114,7 +114,7 @@
       "spotSlug": "oden-bar-yorusakura",
       "spotTitle": "ヨルサクラ",
       "videoId": "qoQCI2G_j0k",
-      "videoTitle": "女性バーテンダーによる日本一のカクテルが飲めるBAR！ラスティーズセカンド【本寺小路】【燕三条TV】｜新潟県三条市",
+      "videoTitle": "女性バーテンダーによる日本一のカクテルが飲めるBAR「ラスティーズセカンド」｜新潟県三条市・本寺小路【燕三条TV】",
       "publishedAt": "2023-06-06T09:17:58Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続2文字、店名の40%）がタイトルに含まれる可能性"
@@ -123,7 +123,7 @@
       "spotSlug": "oden-bar-yorusakura",
       "spotTitle": "ヨルサクラ",
       "videoId": "Q6siVmyRCmY",
-      "videoTitle": "【燕三条TV】「三平」元寿司職人のマスターによる絶品魚料理は必見！｜新潟県三条市",
+      "videoTitle": "元寿司職人のマスターによる絶品魚料理は必見！「三平」｜新潟県燕市【燕三条TV】",
       "publishedAt": "2022-07-02T08:50:53Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続2文字、店名の40%）がタイトルに含まれる可能性"
@@ -132,7 +132,7 @@
       "spotSlug": "oden-bar-yorusakura",
       "spotTitle": "ヨルサクラ",
       "videoId": "3iPhH-38Ogk",
-      "videoTitle": "二代目店主による七輪捌きは圧巻！もつ焼おとん【本寺小路】【燕三条TV】【新潟県三条市】",
+      "videoTitle": "二代目店主による七輪捌きは圧巻！「もつ焼おとん」｜新潟県三条市・本寺小路【燕三条TV】",
       "publishedAt": "2021-01-03T09:35:49Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続2文字、店名の40%）がタイトルに含まれる可能性"
@@ -141,7 +141,7 @@
       "spotSlug": "snack-vogue",
       "spotTitle": "スナック VOGUE",
       "videoId": "byKmlIOhfN0",
-      "videoTitle": "【燕三条TV】Casual Italian Style OGAWA（カジュアルだけれど料理はノーカジュアル！美味しさにとことんこだわるシェフが繰り出す本格的なイタリアン料理は必見｜新潟県三条市",
+      "videoTitle": "カジュアルだけれど料理はノーカジュアル！本格イタリアン「Casual Italian Style OGAWA」｜新潟県三条市【燕三条TV】",
       "publishedAt": "2021-09-26T07:05:12Z",
       "confidence": "low",
       "reason": "店名のごく一部（連続2文字、店名の40%）がタイトルに含まれる可能性"

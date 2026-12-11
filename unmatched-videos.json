@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T12:04:00.095Z",
+  "generatedAt": "2026-12-11T22:24:33.298Z",
   "channel": "@TsubameSanjoTV",
   "note": "燕三条TVで取材済みだが、店舗名と一致しなかった動画（未記事化の可能性がある店舗を含む）。area/storeはタイトルからの機械的な正規表現判定で、推測は行っていない。storeがnullの場合は、このファイルを直接編集してstoreManualに店名を書き込んでよい（再実行時も上書きされない）。storeDisplayはstoreManual優先の表示用フィールド。",
   "videos": [
     {
       "videoId": "KcflQw6sOgQ",
-      "title": "鳥正（焼鳥の名店！だけど魚も美味しい）【燕三条TV】【本寺小路】【新潟県三条市】",
+      "title": "焼鳥の名店！だけど魚も美味しい「鳥正」｜新潟県三条市・本寺小路【燕三条TV】",
       "publishedAt": "2020-11-06T09:39:26Z",
       "area": "honjikoji",
       "store": null,
@@ -14,7 +14,7 @@
     },
     {
       "videoId": "C-gbb1UUzoM",
-      "title": "飲みの後に蕎麦で〆られる貴重な店『蕎麦割烹 麦』【本寺小路】【新潟県三条市】【燕三条TV】",
+      "title": "飲みの後に蕎麦で〆られる貴重な店『蕎麦割烹 麦』｜新潟県三条市・本寺小路【燕三条TV】",
       "publishedAt": "2021-03-01T09:48:49Z",
       "area": "honjikoji",
       "store": null,
@@ -23,61 +23,70 @@
     },
     {
       "videoId": "7Ls4b54nl1g",
-      "title": "【燕三条TV】ひな鳥金子（半羽から揚げの名店）｜新潟県三条市",
+      "title": "半羽から揚げの名店「ひな鳥金子」｜新潟県三条市【燕三条TV】",
       "publishedAt": "2020-04-29T00:39:35Z",
       "area": "sanjo",
-      "store": "ひな鳥金子",
+      "store": null,
       "storeManual": "ひな鳥金子",
       "storeDisplay": "ひな鳥金子"
     },
     {
       "videoId": "NDN1IUo8QVs",
-      "title": "【燕三条TV】中華亭（燕三条系背脂ラーメン 大油）｜新潟県三条市",
+      "title": "燕三条系背脂ラーメン大油「中華亭」｜新潟県三条市【燕三条TV】",
       "publishedAt": "2020-05-09T01:27:30Z",
       "area": "sanjo",
-      "store": "中華亭",
+      "store": null,
       "storeManual": "中華亭",
       "storeDisplay": "中華亭"
     },
     {
       "videoId": "6mn-aUyb0Hk",
-      "title": "【燕三条TV】gallery bar veronica（三条で唯一尖っている店？名物チキンジンジャーカレー？）｜新潟県三条市旭町",
+      "title": "三条で唯一尖っている店？名物チキンジンジャーカレー「gallery bar veronica」｜新潟県三条市旭町【燕三条TV】",
       "publishedAt": "2020-10-13T09:10:38Z",
       "area": "sanjo",
-      "store": "gallery bar veronica",
+      "store": null,
       "storeManual": "gallery bar veronica",
       "storeDisplay": "gallery bar veronica"
     },
     {
       "videoId": "lz-D_a90YK4",
-      "title": "【燕三条TV】味覚天国 たまや（圧倒的な料理数とお酒の種類！）｜新潟県三条市",
+      "title": "圧倒的な料理数とお酒の種類！「味覚天国 たまや」｜新潟県三条市【燕三条TV】",
       "publishedAt": "2021-07-15T09:02:43Z",
       "area": "sanjo",
-      "store": "味覚天国 たまや",
+      "store": null,
       "storeManual": "味覚天国 たまや",
       "storeDisplay": "味覚天国 たまや"
     },
     {
       "videoId": "NwcGHLFir2I",
-      "title": "【燕三条TV】朝から晩まで通しでお酒が飲める「コーヒー村」｜新潟県三条市",
+      "title": "朝から晩まで通しでお酒が飲める「コーヒー村」｜新潟県三条市【燕三条TV】",
       "publishedAt": "2022-05-13T03:38:53Z",
       "area": "sanjo",
-      "store": "朝から晩まで通しでお酒が飲める「コーヒー村」",
+      "store": null,
       "storeManual": "コーヒー村",
       "storeDisplay": "コーヒー村"
     },
     {
-      "videoId": "Qr1JB-iAL2o",
-      "title": "【燕三条TV】極上のジンギスカンが食べれる店「もつ焼 多しろ」｜新潟県三条市",
-      "publishedAt": "2022-06-15T08:38:11Z",
+      "videoId": "G-ENosGabeU",
+      "title": "新潟県で人気NO.1とんかつ屋！「とんかつ三条」｜新潟県三条市【燕三条TV】",
+      "publishedAt": "2022-07-15T09:05:23Z",
       "area": "sanjo",
-      "store": "極上のジンギスカンが食べれる店「もつ焼 多しろ」",
+      "store": null,
       "storeManual": null,
-      "storeDisplay": "極上のジンギスカンが食べれる店「もつ焼 多しろ」"
+      "storeDisplay": null
+    },
+    {
+      "videoId": "QnyNMobvU0c",
+      "title": "町中華飲ろうぜ！絶品中華＆インドカリー「華園」｜新潟県三条市【燕三条TV】",
+      "publishedAt": "2022-11-11T09:36:42Z",
+      "area": "sanjo",
+      "store": null,
+      "storeManual": "華園",
+      "storeDisplay": "華園"
     },
     {
       "videoId": "hXGbocxgz7I",
-      "title": "路地裏の名店『ビストロクレオ』羊をメインとした絶品料理でまさかの大宴会！？｜新潟県三条市【燕三条TV】",
+      "title": "路地裏の名店『ビストロクレオ』羊料理でまさかの大宴会！？｜新潟県三条市【燕三条TV】",
       "publishedAt": "2023-12-14T13:13:25Z",
       "area": "sanjo",
       "store": null,
@@ -85,8 +94,17 @@
       "storeDisplay": "ビストロクレオ"
     },
     {
+      "videoId": "QPk8sWIfNvk",
+      "title": "開店して即満席になる人気老舗店「ホルモンみっちゃん」｜新潟県三条市【燕三条TV】",
+      "publishedAt": "2024-04-11T03:13:41Z",
+      "area": "sanjo",
+      "store": null,
+      "storeManual": "ホルモンみっちゃん",
+      "storeDisplay": "ホルモンみっちゃん"
+    },
+    {
       "videoId": "uCcP_Xh6PNc",
-      "title": "串ぼうず　老舗まっしぐら店！【燕三条TV】｜新潟県三条市",
+      "title": "老舗の串焼き店「串ぼうず」｜新潟県三条市【燕三条TV】",
       "publishedAt": "2025-12-14T09:03:58Z",
       "area": "sanjo",
       "store": null,
@@ -95,7 +113,7 @@
     },
     {
       "videoId": "XF1P70LJUPI",
-      "title": "レストラン三宝でフルコースで飲る(やる)｜新潟県三条市【燕三条TV】",
+      "title": "レストラン三宝でフルコースで飲る（やる）｜新潟県三条市【燕三条TV】",
       "publishedAt": "2026-05-29T09:05:22Z",
       "area": "sanjo",
       "store": null,
@@ -104,7 +122,7 @@
     },
     {
       "videoId": "8WPQBUxgdl4",
-      "title": "天下御麺の国道8号「侍ラーメン」酒飲み必見！ラーメン屋の楽しみ方【燕三条TV】｜新潟県三条市",
+      "title": "天下御麺の国道8号「侍ラーメン」酒飲み必見！ラーメン屋の楽しみ方｜新潟県三条市【燕三条TV】",
       "publishedAt": "2026-12-11T11:21:30Z",
       "area": "sanjo",
       "store": null,
@@ -113,19 +131,19 @@
     },
     {
       "videoId": "MNqRwFc325U",
-      "title": "【燕三条TV】番外編｜テイクアウトしよう！",
+      "title": "番外編｜テイクアウトしよう！【燕三条TV】",
       "publishedAt": "2020-04-21T11:48:09Z",
       "area": "unknown",
-      "store": "番外編",
+      "store": null,
       "storeManual": null,
-      "storeDisplay": "番外編"
+      "storeDisplay": null
     },
     {
       "videoId": "WyHblbvRmS8",
-      "title": "【燕三条TV】喫茶ロンドン（西洋レトロ感あふれる純喫茶。ボリュームも美味しさも半端なし！）｜新潟県燕市",
+      "title": "西洋レトロ感あふれる純喫茶「喫茶ロンドン」ボリュームも美味しさも半端なし！｜新潟県燕市【燕三条TV】",
       "publishedAt": "2020-08-12T10:18:40Z",
       "area": "tsubame",
-      "store": "喫茶ロンドン",
+      "store": null,
       "storeManual": "喫茶ロンドン",
       "storeDisplay": "喫茶ロンドン"
     },
@@ -140,7 +158,7 @@
     },
     {
       "videoId": "vZ06LCqFaKw",
-      "title": "【燕三条TV】2021年明けましておめでとうございます。本動画は燕三条クルー3人がただただ飲んで話しているだけの動画です。",
+      "title": "2021年新年挨拶｜燕三条クルー3人がただただ飲んで話す動画【燕三条TV】",
       "publishedAt": "2020-12-31T16:45:25Z",
       "area": "unknown",
       "store": null,
@@ -149,25 +167,16 @@
     },
     {
       "videoId": "T4cfSnxlMus",
-      "title": "【燕三条TV】てる天（県央地区で本格的天ぷらを食べられる貴重な老舗）｜新潟県燕市",
+      "title": "県央地区で本格天ぷらを食べられる貴重な老舗「てる天」｜新潟県燕市【燕三条TV】",
       "publishedAt": "2021-04-20T03:15:41Z",
       "area": "tsubame",
-      "store": "てる天",
+      "store": null,
       "storeManual": "てる天",
       "storeDisplay": "てる天"
     },
     {
-      "videoId": "QnyNMobvU0c",
-      "title": "華園（町中華飲ろうぜ！絶品中華＆インドカリー）｜燕三条TV",
-      "publishedAt": "2022-11-11T09:36:42Z",
-      "area": "unknown",
-      "store": null,
-      "storeManual": "華園",
-      "storeDisplay": "華園"
-    },
-    {
       "videoId": "YUEsx7VU59k",
-      "title": "燕三条にサンクチュアリあり！？超絶美味のちゃんこが食べられる老舗･ちゃんこ越葉【燕三条TV】｜新潟県燕市",
+      "title": "燕三条にサンクチュアリあり！？超絶美味のちゃんこ「ちゃんこ越葉」｜新潟県燕市【燕三条TV】",
       "publishedAt": "2023-06-15T08:53:47Z",
       "area": "tsubame",
       "store": null,
@@ -176,7 +185,7 @@
     },
     {
       "videoId": "Pw2uRvk-y68",
-      "title": "知る人ぞ知る燕モヒートが飲める路地裏の老舗BAR！【燕三条TV】｜新潟県燕市",
+      "title": "燕モヒートが飲める路地裏の老舗BAR「デラックス」｜新潟県燕市【燕三条TV】",
       "publishedAt": "2023-06-21T09:23:18Z",
       "area": "tsubame",
       "store": null,
@@ -184,17 +193,8 @@
       "storeDisplay": null
     },
     {
-      "videoId": "QPk8sWIfNvk",
-      "title": "開店して即満席になる人気老舗店「ホルモンみっちゃん」｜燕三条TV",
-      "publishedAt": "2024-04-11T03:13:41Z",
-      "area": "unknown",
-      "store": null,
-      "storeManual": "ホルモンみっちゃん",
-      "storeDisplay": "ホルモンみっちゃん"
-    },
-    {
       "videoId": "HXigcEDELQ0",
-      "title": "これぞ元祖鬼脂！らーめん潤で飲んでみた＜酒麺亭潤＞新潟県燕市【燕三条TV】",
+      "title": "これぞ元祖鬼脂！らーめん潤〈酒麺亭潤〉で飲んでみた｜新潟県燕市【燕三条TV】",
       "publishedAt": "2024-09-14T12:00:30Z",
       "area": "tsubame",
       "store": null,
@@ -203,7 +203,7 @@
     },
     {
       "videoId": "PBL7QfScfAs",
-      "title": "肉にこだわるイタリアン『サントピアット』これは酒が止まらない！【燕三条TV】【新潟県加茂市】",
+      "title": "肉にこだわるイタリアン『サントピアット』これは酒が止まらない！｜新潟県加茂市【燕三条TV】",
       "publishedAt": "2026-10-25T08:53:00Z",
       "area": "unknown",
       "store": null,
