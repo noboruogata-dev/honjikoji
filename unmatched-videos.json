@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:11:08.331Z",
+  "generatedAt": "2026-12-11T12:04:00.095Z",
   "channel": "@TsubameSanjoTV",
   "note": "燕三条TVで取材済みだが、店舗名と一致しなかった動画（未記事化の可能性がある店舗を含む）。area/storeはタイトルからの機械的な正規表現判定で、推測は行っていない。storeがnullの場合は、このファイルを直接編集してstoreManualに店名を書き込んでよい（再実行時も上書きされない）。storeDisplayはstoreManual優先の表示用フィールド。",
   "videos": [
@@ -101,6 +101,15 @@
       "store": null,
       "storeManual": "レストラン三宝",
       "storeDisplay": "レストラン三宝"
+    },
+    {
+      "videoId": "8WPQBUxgdl4",
+      "title": "天下御麺の国道8号「侍ラーメン」酒飲み必見！ラーメン屋の楽しみ方【燕三条TV】｜新潟県三条市",
+      "publishedAt": "2026-12-11T11:21:30Z",
+      "area": "sanjo",
+      "store": null,
+      "storeManual": null,
+      "storeDisplay": null
     },
     {
       "videoId": "MNqRwFc325U",
