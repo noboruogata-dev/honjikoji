@@ -1,5 +1,6 @@
 ---
 title: "Osteria Kissui tei"
+seoTitle: "三条市本寺小路の本格イタリアン Osteria Kissui tei"
 genre: "居酒屋"
 address: "新潟県三条市本町2-9-1 ひのやビル1F"
 mapQuery: "Osteria Kissui tei 三条市"
@@ -19,7 +20,7 @@ vibes:
 isNew: true
 youtubeVideos:
   - id: "bwEV7Lj81Eo"
-description: "本寺小路で25年以上愛されるイタリアン居酒屋「Osteria Kissui tei」が移転リニューアル。落ち着いた隠れ家空間で、人気のゴルゴンゾーラパスタやボトルワインを1軒目から2次会まで楽しめます。"
+description: "新潟県三条市の本寺小路で25年以上愛される本格イタリアン居酒屋「Osteria Kissui tei」。人気のゴルゴンゾーラパスタやニョッキ、厳選ボトルワインが楽しめます。カウンターやテーブル席のある隠れ家空間で、1軒目から2次会までゆったり過ごせます。"
 pubDate: 2026-10-02
 ---
 
@@ -56,3 +57,5 @@ pubDate: 2026-10-02
 しっかりとお腹を満たしたい1軒目のディナー利用にはもちろん、少し飲み足りないときの2次会にもぴったりです。
 
 本寺小路の夜を優雅に締めくくる特別な場所として、美味しい料理とお酒に酔いしれてみてはいかがでしょうか。
+
+※「Osteria Kissui tei」は「生粋亭」「きっすいてい」と表記されることもあります。
