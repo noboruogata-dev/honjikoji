@@ -1,4 +1,5 @@
 ---
+import { isSpotPublished } from "../lib/spot-publication";
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -24,7 +25,7 @@ import { isRecentlyPublished } from '../lib/spotFreshness';
 // （2026年9月、Wine Bar MARGAUXで発生）。
 // Hero内の「何軒中何軒が営業中」表示は掲載店"全件"を対象にするため、
 // slice前の全件を別途保持する。
-const allSpots = await getCollection('spots');
+const allSpots = await getCollection('spots', ({ id }) => isSpotPublished(id));
 const availableGenres = new Set(allSpots.map((spot) => spot.data.genre));
 const quickGenres = ['居酒屋', 'BAR'].filter((genre) => availableGenres.has(genre));
 const featuredSpots = [...allSpots]
@@ -38,7 +39,7 @@ const featuredSpots = [...allSpots]
 
 // お知らせ・更新情報。夜話の公開通知は直後の専用セクションと重複するため
 // トップでは除外し、ニュース一覧には残す。ここでは最新3件に絞る。
-const news = (await getCollection('news'))
+const news = (await getCollection('news', ({ data }) => !data.relatedSpotSlug || isSpotPublished(data.relatedSpotSlug)))
   .filter((item) => !item.data.relatedColumnSlug)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 3);

@@ -1,0 +1,26 @@
+name: Refresh scheduled spot visibility
+
+on:
+  schedule:
+    # 12/27 00:07 JST. 静的サイトの非掲載判定を反映するため再ビルドを起動する。
+    - cron: '7 15 26 12 *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Trigger a production rebuild
+        run: |
+          if [[ "$(TZ=Asia/Tokyo date +%F)" != "2026-12-27" ]]; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit --allow-empty -m 'chore(spots): refresh scheduled visibility'
+          git push origin HEAD:main

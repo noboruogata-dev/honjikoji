@@ -1,4 +1,5 @@
 ---
+import { isSpotPublished } from "../../lib/spot-publication";
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
@@ -11,7 +12,7 @@ import { ArrowRight, Megaphone } from '@lucide/astro';
 import { resolveOgpImage } from '../../lib/ogpImagePath';
 
 export async function getStaticPaths() {
-  const news = await getCollection('news');
+  const news = await getCollection('news', ({ data }) => !data.relatedSpotSlug || isSpotPublished(data.relatedSpotSlug));
   return news.map((item) => ({
     params: { slug: item.id },
     props: { item },

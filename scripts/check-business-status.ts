@@ -27,6 +27,7 @@ import { readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readFrontmatter } from './lib/gemini-agents.js';
+import { isSpotPublished } from '../src/lib/spot-publication.js';
 import { resolveBusinessStatus, type BusinessStatus } from './lib/googlePlaces.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -68,6 +69,7 @@ async function main() {
 
   for (const file of files) {
     const slug = file.replace(/\.md$/, '');
+    if (!isSpotPublished(slug)) continue;
     const frontmatter = await readFrontmatter(SPOTS_DIR, slug);
     const title =
       frontmatter && typeof frontmatter.title === 'string' ? frontmatter.title : slug;

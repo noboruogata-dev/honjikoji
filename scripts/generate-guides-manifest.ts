@@ -24,6 +24,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readFrontmatter } from './lib/gemini-agents.js';
 import { GUIDES, GUIDE_MIN_SPOTS_FOR_INDEX, type GuideSpotInput } from '../src/lib/guides.js';
+import { isSpotPublished } from '../src/lib/spot-publication.js';
 import type { HourRule } from '../src/lib/hours.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -47,6 +48,7 @@ async function main() {
   const spots: GuideSpotInput[] = [];
   for (const file of files) {
     const slug = file.replace(/\.md$/, '');
+    if (!isSpotPublished(slug)) continue;
     const fm = await readFrontmatter(SPOTS_DIR, slug);
     if (!fm) continue;
     spots.push(toGuideSpotInput(fm));

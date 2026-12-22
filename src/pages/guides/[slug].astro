@@ -1,4 +1,5 @@
 ---
+import { isSpotPublished } from "../../lib/spot-publication";
 /**
  * src/pages/guides/[slug].astro
  *
@@ -32,7 +33,7 @@ export async function getStaticPaths() {
 const { guide } = Astro.props as { guide: GuideDefinition };
 const isHashigo = guide.slug === 'hashigo';
 
-const spots = (await getCollection('spots')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const spots = (await getCollection('spots', ({ id }) => isSpotPublished(id))).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const matched = spots.filter((spot) => guide.matches(spot.data));
 const hashigoGroups = isHashigo ? classifyHashigo(matched, (spot) => spot.data) : null;
 
